@@ -1,0 +1,16 @@
+{
+	"name": "df-azureprojectz",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "364d65d5-b420-46ea-97cd-f76ed79b1bd3",
+		"tenantId": "21a563d5-3894-4467-8793-f15744a09b54"
+	}
+}
